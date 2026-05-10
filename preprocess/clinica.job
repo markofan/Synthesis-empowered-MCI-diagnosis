@@ -1,0 +1,6 @@
+
+source activate clinicaEnv
+echo start on $(date)
+clinica run t1-linear -wd ./temp_t1 -np 4 -tsv xxx.tsv /xxx/BIDS /xxx/CAPS
+clinica run pet-linear -wd ./temp_pet -np 4 -tsv xxx.tsv /xxx/BIDS /xxx/CAPS 18FFDG pons2
+echo end on $(date)
